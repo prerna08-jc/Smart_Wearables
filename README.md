@@ -1,6 +1,11 @@
 # Smart Wearables: Context-Aware Human Activity Recognition
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10+-blue?logo=python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/TensorFlow-Keras-orange?logo=tensorflow](https://img.shields.io/badge/TensorFlow-Keras-orange?logo=tensorflow)" />   \<img src="[https://img.shields.io/badge/Arduino-Embedded-green?logo=arduino](https://img.shields.io/badge/Arduino-Embedded-green?logo=arduino)" />   \<img src="[https://img.shields.io/badge/Deep%20Learning-CNN--LSTM-purple](https://img.shields.io/badge/Deep%20Learning-CNN--LSTM-purple)" />   \<img src="[https://img.shields.io/badge/License-Academic-lightgrey](https://img.shields.io/badge/License-Academic-lightgrey)" /> \</p>
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange)
+![Arduino](https://img.shields.io/badge/Arduino-IDE-green)
+![License](https://img.shields.io/badge/License-Academic-lightgrey)
 
 \<p align="center">   \<b>An intelligent wearable-based activity recognition system combining deep learning, contextual feature extraction, belief-based reasoning, and temporal intelligence for real-time human activity monitoring.\</b> \</p>
 
