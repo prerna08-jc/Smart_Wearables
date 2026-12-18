@@ -227,27 +227,6 @@ Additional preprocessing resources include
 
 ---
 
-## Future Enhancements
-
-- Mobile application support
-- Cloud synchronization
-- Multi-user activity monitoring
-- Fall detection
-- Health monitoring
-- Emergency alert system
-- IoT integration
-
----
-
-## Contributors
-
-- Ayush Acharya
-- Prerna Choudhary
-
-This project was developed collaboratively as part of an academic team project.
-
----
-
 ## License
 
 This project is intended for educational and research purposes.
