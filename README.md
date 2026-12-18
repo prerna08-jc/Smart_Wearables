@@ -7,7 +7,7 @@
 ![Arduino](https://img.shields.io/badge/Arduino-IDE-green)
 ![License](https://img.shields.io/badge/License-Academic-lightgrey)
 
-\<p align="center">   \<b>An intelligent wearable-based activity recognition system combining deep learning, contextual feature extraction, belief-based reasoning, and temporal intelligence for real-time human activity monitoring.\</b> \</p>
+An intelligent wearable-based activity recognition system combining deep learning, contextual feature extraction, belief-based reasoning, and temporal intelligence for real-time human activity monitoring.
 
 ---
 
